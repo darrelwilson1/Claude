@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOIR Studio — Creative Digital Agency</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Cursor follower -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- WebGL Background Canvas -->
+  <canvas id="webgl-canvas"></canvas>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-text">
+        <span class="loader-letter" style="--i:0">N</span>
+        <span class="loader-letter" style="--i:1">O</span>
+        <span class="loader-letter" style="--i:2">I</span>
+        <span class="loader-letter" style="--i:3">R</span>
+      </div>
+      <div class="loader-bar">
+        <div class="loader-progress" id="loaderProgress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <a href="#" class="hover-target">NOIR<span class="accent">.</span></a>
+    </div>
+    <div class="nav-links">
+      <a href="#work" class="nav-link hover-target" data-text="Work">Work</a>
+      <a href="#about" class="nav-link hover-target" data-text="About">About</a>
+      <a href="#services" class="nav-link hover-target" data-text="Services">Services</a>
+      <a href="#contact" class="nav-link hover-target" data-text="Contact">Contact</a>
+    </div>
+    <div class="nav-menu hover-target" id="menuToggle">
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-links">
+      <a href="#work" class="mobile-link hover-target">Work</a>
+      <a href="#about" class="mobile-link hover-target">About</a>
+      <a href="#services" class="mobile-link hover-target">Services</a>
+      <a href="#contact" class="mobile-link hover-target">Contact</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="hero-tag-line"></span>
+        <span class="hero-tag-text">Digital Creative Agency</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-line"><span class="hero-word" data-scroll>We craft</span></span>
+        <span class="hero-line"><span class="hero-word" data-scroll>digital</span> <span class="hero-word italic" data-scroll>experiences</span></span>
+        <span class="hero-line"><span class="hero-word" data-scroll>that</span> <span class="hero-word outline" data-scroll>inspire</span></span>
+      </h1>
+      <div class="hero-bottom">
+        <p class="hero-desc">Award-winning studio specializing in brand identity, digital design, and immersive web experiences.</p>
+        <div class="hero-scroll-indicator">
+          <div class="scroll-line"></div>
+          <span>Scroll to explore</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+  </section>
+
+  <!-- Marquee -->
+  <section class="marquee-section">
+    <div class="marquee">
+      <div class="marquee-track">
+        <span class="marquee-item">Design &mdash;</span>
+        <span class="marquee-item">Development &mdash;</span>
+        <span class="marquee-item">Branding &mdash;</span>
+        <span class="marquee-item">Motion &mdash;</span>
+        <span class="marquee-item">Strategy &mdash;</span>
+        <span class="marquee-item">Design &mdash;</span>
+        <span class="marquee-item">Development &mdash;</span>
+        <span class="marquee-item">Branding &mdash;</span>
+        <span class="marquee-item">Motion &mdash;</span>
+        <span class="marquee-item">Strategy &mdash;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work / Projects Section -->
+  <section class="section work-section" id="work">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <h2 class="section-title" data-scroll-reveal>Selected <em>Works</em></h2>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card hover-target" data-parallax="0.05">
+        <div class="project-image">
+          <div class="project-image-inner" style="--hue: 220"></div>
+          <div class="project-overlay">
+            <span class="project-category">Branding / Web</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Meridian Labs</h3>
+          <span class="project-year">2026</span>
+        </div>
+      </div>
+
+      <div class="project-card hover-target" data-parallax="-0.08">
+        <div class="project-image">
+          <div class="project-image-inner" style="--hue: 280"></div>
+          <div class="project-overlay">
+            <span class="project-category">Interactive / WebGL</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Aether Protocol</h3>
+          <span class="project-year">2025</span>
+        </div>
+      </div>
+
+      <div class="project-card hover-target" data-parallax="0.06">
+        <div class="project-image">
+          <div class="project-image-inner" style="--hue: 160"></div>
+          <div class="project-overlay">
+            <span class="project-category">Motion / Identity</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Solstice Audio</h3>
+          <span class="project-year">2025</span>
+        </div>
+      </div>
+
+      <div class="project-card hover-target" data-parallax="-0.04">
+        <div class="project-image">
+          <div class="project-image-inner" style="--hue: 30"></div>
+          <div class="project-overlay">
+            <span class="project-category">E-Commerce / UX</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Velvet Collective</h3>
+          <span class="project-year">2024</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section with Scroll Storytelling -->
+  <section class="section about-section" id="about">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <h2 class="section-title" data-scroll-reveal>About <em>Us</em></h2>
+    </div>
+
+    <div class="about-content">
+      <div class="about-story">
+        <div class="story-block" data-scroll-reveal>
+          <p class="story-text large">We are a collective of designers, developers, and dreamers who believe in the <em>power of digital craft</em>.</p>
+        </div>
+        <div class="story-block" data-scroll-reveal>
+          <p class="story-text">Founded in 2019, NOIR has evolved from a small design studio into a full-service creative agency. We partner with visionary brands to create experiences that push boundaries.</p>
+        </div>
+      </div>
+
+      <div class="about-stats">
+        <div class="stat-item" data-scroll-reveal>
+          <span class="stat-number" data-count="147">0</span>
+          <span class="stat-label">Projects Delivered</span>
+        </div>
+        <div class="stat-item" data-scroll-reveal>
+          <span class="stat-number" data-count="12">0</span>
+          <span class="stat-label">Awwwards Honors</span>
+        </div>
+        <div class="stat-item" data-scroll-reveal>
+          <span class="stat-number" data-count="38">0</span>
+          <span class="stat-label">Global Clients</span>
+        </div>
+        <div class="stat-item" data-scroll-reveal>
+          <span class="stat-number" data-count="7">0</span>
+          <span class="stat-label">Years of Craft</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section services-section" id="services">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <h2 class="section-title" data-scroll-reveal>Our <em>Services</em></h2>
+    </div>
+
+    <div class="services-list">
+      <div class="service-item hover-target" data-scroll-reveal>
+        <span class="service-number">01</span>
+        <div class="service-content">
+          <h3 class="service-title">Brand Identity</h3>
+          <p class="service-desc">Strategy, visual identity, brand guidelines, and positioning for companies ready to stand out.</p>
+        </div>
+        <div class="service-arrow">&rarr;</div>
+      </div>
+      <div class="service-item hover-target" data-scroll-reveal>
+        <span class="service-number">02</span>
+        <div class="service-content">
+          <h3 class="service-title">Web Design & Development</h3>
+          <p class="service-desc">Immersive websites, web applications, and e-commerce platforms built with cutting-edge technology.</p>
+        </div>
+        <div class="service-arrow">&rarr;</div>
+      </div>
+      <div class="service-item hover-target" data-scroll-reveal>
+        <span class="service-number">03</span>
+        <div class="service-content">
+          <h3 class="service-title">Motion & Interactive</h3>
+          <p class="service-desc">WebGL experiences, 3D visualizations, motion graphics, and interactive storytelling.</p>
+        </div>
+        <div class="service-arrow">&rarr;</div>
+      </div>
+      <div class="service-item hover-target" data-scroll-reveal>
+        <span class="service-number">04</span>
+        <div class="service-content">
+          <h3 class="service-title">Digital Strategy</h3>
+          <p class="service-desc">Data-driven campaigns, content strategy, and digital transformation consulting.</p>
+        </div>
+        <div class="service-arrow">&rarr;</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial Section -->
+  <section class="section testimonial-section">
+    <div class="testimonial-content" data-scroll-reveal>
+      <blockquote class="testimonial-quote">
+        &ldquo;NOIR didn&rsquo;t just design our website &mdash; they crafted an experience that transformed how our audience perceives our brand.&rdquo;
+      </blockquote>
+      <div class="testimonial-author">
+        <span class="author-name">Alexandra Chen</span>
+        <span class="author-role">CEO, Meridian Labs</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact-section" id="contact">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <h2 class="section-title" data-scroll-reveal>Let&rsquo;s <em>Talk</em></h2>
+    </div>
+
+    <div class="contact-content">
+      <div class="contact-cta" data-scroll-reveal>
+        <p class="contact-text">Have a project in mind? We&rsquo;d love to hear about it.</p>
+        <a href="mailto:hello@noirstudio.com" class="contact-email hover-target">hello@noirstudio.com</a>
+      </div>
+      <div class="contact-details" data-scroll-reveal>
+        <div class="contact-group">
+          <span class="contact-label">Location</span>
+          <span class="contact-value">New York / London / Tokyo</span>
+        </div>
+        <div class="contact-group">
+          <span class="contact-label">Social</span>
+          <div class="contact-socials">
+            <a href="#" class="social-link hover-target">Instagram</a>
+            <a href="#" class="social-link hover-target">Dribbble</a>
+            <a href="#" class="social-link hover-target">LinkedIn</a>
+            <a href="#" class="social-link hover-target">Twitter</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">NOIR<span class="accent">.</span></span>
+      <span class="footer-copy">&copy; 2026 All rights reserved</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
